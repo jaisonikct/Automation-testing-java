@@ -11,11 +11,10 @@ public class LocatorTest {
         WebDriver driver = new ChromeDriver();
         driver.get("https://www.google.com");
 
-        driver.findElement(By.name("q")).sendKeys("Selenium testing");
+        driver.findElement(By.xpath("//input[@name='q']"))
+                .sendKeys("XPath in Selenium");
 
-        // Pause for 3 seconds so you can see typing
         Thread.sleep(3000);
-
         driver.quit();
     }
 }
